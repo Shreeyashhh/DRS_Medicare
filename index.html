@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Shindes Medicare | Premium Hospital in Saraswati Nagar, Nashik</title>
+    <meta name="description" content="Experience premium healthcare at Dr. Shindes Medicare. Led by Dr. Rohit Shinde & Dr. Neha Shinde in Saraswati Nagar, Nashik. Book consultations online.">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Header & Navbar -->
+    <header class="header" id="header">
+        <div class="container navbar">
+            <a href="#home" class="logo-container">
+                <img src="logo.jpg" alt="Dr. Shindes Medicare Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-title">Dr. Shinde's</span>
+                    <span class="logo-tagline">Medicare Hospital</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#services" class="nav-link">Specialities</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <!-- CTA inside mobile menu -->
+                <button class="btn btn-primary js-open-booking" style="margin-top: 1rem; width: 100%; display: none;" id="mobileCtaBtn">
+                    <i class="far fa-calendar-alt"></i> Book Appointment
+                </button>
+            </nav>
+
+            <div class="nav-cta">
+                <button class="btn btn-primary js-open-booking">
+                    <i class="far fa-calendar-alt"></i> Book Appointment
+                </button>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content reveal-left">
+                <div class="hero-tag">
+                    <i class="fas fa-circle-check"></i> Trusted Healthcare in Nashik
+                </div>
+                <h1 class="hero-title">
+                    Your Health is Our <span>Top Priority</span>
+                </h1>
+                <p class="hero-desc">
+                    Welcome to Dr. Shindes Medicare, a state-of-the-art hospital located in Saraswati Nagar, Nashik. Run by the renowned Dr. Rohit Shinde and Dr. Neha Shinde, we offer compassionate, world-class medical treatments tailored to your family's needs.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary js-open-booking">
+                        Book Consultancy <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <a href="#services" class="btn btn-outline">
+                        Our Services
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">15<span>+</span></span>
+                        <span class="stat-label">Years of Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10k<span>+</span></span>
+                        <span class="stat-label">Happy Patients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100<span>%</span></span>
+                        <span class="stat-label">Care & Commitment</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal-right">
+                <div class="hero-image-container">
+                    <img src="doctors.png" alt="Dr. Rohit Shinde and Dr. Neha Shinde" class="hero-img">
+                </div>
+                <!-- Interactive Badges floating over image -->
+                <div class="hero-badge hero-badge-1">
+                    <div class="badge-icon"><i class="fas fa-user-doctor"></i></div>
+                    <div class="badge-info">
+                        <span class="badge-title">Expert Doctors</span>
+                        <span class="badge-subtitle">Dr. Rohit & Dr. Neha</span>
+                    </div>
+                </div>
+                <div class="hero-badge hero-badge-2">
+                    <div class="badge-icon"><i class="fas fa-house-chimney-medical"></i></div>
+                    <div class="badge-info">
+                        <span class="badge-title">Modern Hospital</span>
+                        <span class="badge-subtitle">Saraswati Nagar, Nashik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Band -->
+    <section class="stats-band">
+        <div class="container stats-band-grid">
+            <div class="band-stat-item">
+                <i class="fas fa-hospital-user band-stat-icon"></i>
+                <span class="band-stat-num">24/7</span>
+                <span class="band-stat-label">Emergency Service</span>
+            </div>
+            <div class="band-stat-item">
+                <i class="fas fa-user-shield band-stat-icon"></i>
+                <span class="band-stat-num">100%</span>
+                <span class="band-stat-label">Safe & Sanitized Clinic</span>
+            </div>
+            <div class="band-stat-item">
+                <i class="fas fa-hand-holding-heart band-stat-icon"></i>
+                <span class="band-stat-num">Personal</span>
+                <span class="band-stat-label">Patient Care Plans</span>
+            </div>
+            <div class="band-stat-item">
+                <i class="fas fa-flask-vial band-stat-icon"></i>
+                <span class="band-stat-num">Advanced</span>
+                <span class="band-stat-label">Diagnostic Tools</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Dr. Rohit & Dr. Neha Shinde) -->
+    <section class="section about" id="about">
+        <div class="container about-grid">
+            <div class="about-images reveal-left">
+                <div class="about-image-card">
+                    <img src="clinic.png" alt="Dr. Shindes Medicare Clinic Lobby">
+                </div>
+                <div class="about-experience-badge">
+                    <span class="exp-number">15</span>
+                    <span class="exp-text">Years of<br>Excellence</span>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <span class="section-tag">About Our Hospital</span>
+                <h2 class="section-title">Leading Healthcare Led by <span>Dedicated Specialists</span></h2>
+                <p class="hero-desc" style="font-size: 1.05rem; margin-bottom: 1.5rem;">
+                    Dr. Shindes Medicare is built on a foundation of trust, medical expertise, and clinical excellence. We strive to provide premium yet accessible medical treatment in Nashik, ensuring every patient receives personalized care in a comfortable environment.
+                </p>
+                <p class="hero-desc" style="font-size: 1.05rem; margin-bottom: 2rem;">
+                    Our hospital is equipped with cutting-edge medical tools, modern consulting rooms, and dedicated outpatient departments, ensuring all treatments are smooth and professional.
+                </p>
+                
+                <ul class="hospital-features">
+                    <li><i class="fas fa-circle-check"></i> Advanced Medical Equipment & Technology</li>
+                    <li><i class="fas fa-circle-check"></i> Compassionate Nurses and Friendly Support Staff</li>
+                    <li><i class="fas fa-circle-check"></i> Located in a Peaceful and Accessible Area of Saraswati Nagar</li>
+                </ul>
+
+                <div class="doctors-profiles">
+                    <div class="doctor-card">
+                        <div class="doc-avatar"><i class="fas fa-user-tie"></i></div>
+                        <h3 class="doc-name">Dr. Rohit Shinde</h3>
+                        <span class="doc-title">M.S. General Surgeon</span>
+                        <p class="doc-bio">Specializing in minimally invasive laparoscopic surgery, advanced abdominal procedures, and comprehensive general medicine consultations.</p>
+                    </div>
+                    <div class="doctor-card neha">
+                        <div class="doc-avatar"><i class="fas fa-user-doctor"></i></div>
+                        <h3 class="doc-name">Dr. Neha Shinde</h3>
+                        <span class="doc-title">D.G.O. Gynecologist</span>
+                        <p class="doc-bio">Specializing in high-risk pregnancy care, infertility treatment, women's wellness checks, and expert pediatric consultation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Specialities Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                <span class="section-tag purple">Our Specialities</span>
+                <h2 class="section-title">Comprehensive <span>Medical Services</span></h2>
+                <p class="section-subtitle">We offer specialized medical and surgical services designed to safeguard your family's health at every stage of life.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3 class="service-title">General Consultation</h3>
+                    <p class="service-desc">Complete diagnostic analysis, lifestyle guidance, chronic disease management, and preventive medical health checkups.</p>
+                    <a href="#" class="service-link js-open-booking">Book Consultation <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card purple reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-crutch"></i></div>
+                    <h3 class="service-title">General Surgery</h3>
+                    <p class="service-desc">Expert surgical interventions, hernia repair, appendix treatment, and advanced laparoscopic operations by Dr. Rohit Shinde.</p>
+                    <a href="#" class="service-link js-open-booking">Book Surgery Consult <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="service-icon"><i class="fas fa-baby-carriage"></i></div>
+                    <h3 class="service-title">Gynecology & Obstetrics</h3>
+                    <p class="service-desc">Antenatal care, safe deliveries, hormonal disorder treatments, menopausal health, and fertility advice by Dr. Neha Shinde.</p>
+                    <a href="#" class="service-link js-open-booking">Book Gynecologist <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card purple reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-baby"></i></div>
+                    <h3 class="service-title">Pediatric Consultations</h3>
+                    <p class="service-desc">Specialized newborn care, children's developmental checks, vaccinations, and treatment for pediatric infections.</p>
+                    <a href="#" class="service-link js-open-booking">Book Pediatrician <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-heart-pulse"></i></div>
+                    <h3 class="service-title">Preventive Cardiology</h3>
+                    <p class="service-desc">Hypertension management, cardiac screening, diabetic health guidance, and customized healthy heart plans.</p>
+                    <a href="#" class="service-link js-open-booking">Book Cardiac Consult <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card purple reveal reveal-delay-3">
+                    <div class="service-icon"><i class="fas fa-vials"></i></div>
+                    <h3 class="service-title">Diagnostics & Lab</h3>
+                    <p class="service-desc">Fully automated laboratory tests, blood work, ECG testing, and rapid results reporting in-house for all patients.</p>
+                    <a href="#" class="service-link js-open-booking">Book Diagnostic <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA Banner -->
+    <section class="cta-banner">
+        <div class="container cta-content reveal">
+            <h2 class="cta-title">Need Professional Medical Advice?</h2>
+            <p class="cta-desc">Schedule a personal physical or online consultancy session with Dr. Rohit Shinde or Dr. Neha Shinde. Get an expert analysis on your health concern today.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-white js-open-booking">
+                    <i class="far fa-calendar-check"></i> Schedule Appointment
+                </button>
+                <a href="tel:+919876543210" class="btn btn-transparent-white">
+                    <i class="fas fa-phone-volume"></i> Emergency Call
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                <span class="section-tag">Patient Stories</span>
+                <h2 class="section-title">What Our Patients <span>Say About Us</span></h2>
+                <p class="section-subtitle">Real experiences shared by patients who received treatment at Dr. Shindes Medicare Hospital in Saraswati Nagar, Nashik.</p>
+            </div>
+
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-container" id="testimonialContainer">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"Dr. Rohit Shinde performed my laparoscopic gallbladder surgery last month. The entire process was seamless, painless, and highly professional. The post-operative care was exemplary, and Dr. Rohit was always available to answer any concerns. I highly recommend this clinic!"</p>
+                            <h4 class="testimonial-author">Rajesh K. Kulkarni</h4>
+                            <span class="author-role">Nashik Resident</span>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"We consult Dr. Neha Shinde for our daughter's health and gynecological checks. She is incredibly warm, patient, and highly knowledgeable. She makes us feel extremely comfortable and explains everything clearly. The clinic environment in Saraswati Nagar is very pleasant and tidy."</p>
+                            <h4 class="testimonial-author">Anjali S. Patil</h4>
+                            <span class="author-role">Mother of 2</span>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="testimonial-text">"The staff at DRS Medicare is extremely supportive and polite. The clinic is very clean, and they follow strict sanitization standards. Booking an appointment is very easy, and the consultation rates are highly reasonable. Dr. Rohit is highly skilled and down-to-earth."</p>
+                            <h4 class="testimonial-author">Vikas M. Deshmukh</h4>
+                            <span class="author-role">Regular Patient</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="control-btn" id="prevTestimonial" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+                    <div class="dot-indicators" id="dotsContainer"></div>
+                    <button class="control-btn" id="nextTestimonial" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info-card reveal-left">
+                <div class="info-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h3>Contact Information</h3>
+                    <p>Reach out to us directly or visit our hospital premises in Nashik.</p>
+                </div>
+                
+                <ul class="info-list">
+                    <li class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-location-dot"></i></div>
+                        <div class="info-content">
+                            <h4>Hospital Location</h4>
+                            <p>Dr. Shindes Medicare, Saraswati Nagar, Near Mumbai Naka, Nashik, Maharashtra - 422003</p>
+                        </div>
+                    </li>
+                    <li class="info-item">
+                        <div class="info-icon"><i class="fas fa-phone-volume"></i></div>
+                        <div class="info-content">
+                            <h4>Call For Inquiries</h4>
+                            <p>+91 98230 45678<br>+91 94220 12345</p>
+                        </div>
+                    </li>
+                    <li class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <div class="info-content">
+                            <h4>Email Us</h4>
+                            <p>info@drshindesmedicare.com<br>drs.medicare.nsk@gmail.com</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-card reveal-right">
+                <div class="info-header">
+                    <span class="section-tag purple">Send Message</span>
+                    <h3>Have an Inquiry?</h3>
+                    <p>Fill out the quick form below and our medical coordinators will respond shortly.</p>
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Full Name *</label>
+                            <input type="text" id="contactName" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Email Address *</label>
+                            <input type="email" id="contactEmail" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject" class="form-label">Subject</label>
+                        <input type="text" id="contactSubject" class="form-control" placeholder="General Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage" class="form-label">Your Message *</label>
+                        <textarea id="contactMessage" class="form-control" rows="4" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 12px; padding: 1rem;">
+                        <i class="far fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-about">
+                <a href="#home" class="logo-container" style="margin-bottom: 1.5rem;">
+                    <img src="logo.jpg" alt="Dr. Shindes Medicare Logo" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-title">Dr. Shinde's</span>
+                        <span class="logo-tagline">Medicare Hospital</span>
+                    </div>
+                </a>
+                <p class="footer-desc">
+                    Providing premium healthcare solutions under the specialized guidance of Dr. Rohit Shinde and Dr. Neha Shinde. Caring for your loved ones since 2011.
+                </p>
+                <p class="footer-desc" style="font-size: 0.85rem; color: #64748b;">
+                    Saraswati Nagar, Nashik, Maharashtra, India.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Specialities</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="footer-title">Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">General Medicine</a></li>
+                    <li><a href="#services">Laparoscopic Surgery</a></li>
+                    <li><a href="#services">High-risk Pregnancy</a></li>
+                    <li><a href="#services">Newborn Pediatric Care</a></li>
+                    <li><a href="#services">Diagnostic Testing</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="footer-title">Hospital Hours</h4>
+                <ul class="footer-hours">
+                    <li>
+                        <span class="hours-days">Monday - Saturday</span>
+                        <span>09:00 AM - 09:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="hours-days">Sunday</span>
+                        <span>10:00 AM - 01:00 PM</span>
+                    </li>
+                    <li>
+                        <span class="hours-days">Emergency Room</span>
+                        <span style="color: var(--accent-rose); font-weight: 600;">Open 24/7</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p class="copyright">
+                &copy; 2026 Dr. Shindes Medicare Hospital. All Rights Reserved. Created with care.
+            </p>
+            <div class="footer-utility">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal - Appointment Booking -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-title">
+                    <h3>Book Consultancy</h3>
+                    <p>Consult with Dr. Rohit Shinde or Dr. Neha Shinde</p>
+                </div>
+                <button class="modal-close" id="closeModal" aria-label="Close Modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="bookName" class="form-label">Full Name *</label>
+                        <input type="text" id="bookName" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="bookEmail" class="form-label">Email Address</label>
+                            <input type="email" id="bookEmail" class="form-control" placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="bookPhone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="bookPhone" class="form-control" placeholder="+91 98765 43210" required>
+                        </div>
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="bookDoctor" class="form-label">Consulting Specialist *</label>
+                            <select id="bookDoctor" class="form-control" required>
+                                <option value="" disabled selected>Select Specialist</option>
+                                <option value="Dr. Rohit Shinde (General Surgeon)">Dr. Rohit Shinde (General Surgery / Medicine)</option>
+                                <option value="Dr. Neha Shinde (Gynecologist)">Dr. Neha Shinde (Gynecology / Pediatrics)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookDate" class="form-label">Preferred Date *</label>
+                            <input type="date" id="bookDate" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookMessage" class="form-label">Medical Concerns / Notes</label>
+                        <textarea id="bookMessage" class="form-control" rows="3" placeholder="Briefly describe your symptoms or health queries..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 12px; padding: 1.1rem; margin-top: 1rem; box-shadow: var(--shadow-teal);">
+                        <i class="far fa-check-circle"></i> Confirm Appointment
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
